@@ -33,9 +33,10 @@ Step 4: Apply an Unsupervised Model (K-Means Clustering)
 
 Unsupervised models, like clustering algorithms, try to find patterns or
 groupings within data without explicit labels. K-Means is a popular clustering algorithm that partitions data into K clusters. Here, we'll use K-Means to group our 5 sentences based on their vector representations.
+We'll choose n_clusters=2 to see if it separates the sentences into two meaningful groups (e.g., animal-related vs. vehicle-related).
 
 # Internship-NLP-Assignment_4_Rule_Based_Chatbot
 A rule-based chatbot is a conversational agent that operates based on a predefined set of rules and patterns. It doesn't use artificial intelligence or machine learning in the way more advanced chatbots do. Instead, it relies on a script or a flow chart to understand user input and generate responses. It is a conversational agent that operates on a fixed set of predefined instructions, often following a "if-this-then-that" logic.
 
 
-We'll choose n_clusters=2 to see if it separates the sentences into two meaningful groups (e.g., animal-related vs. vehicle-related).
+
